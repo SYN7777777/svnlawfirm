@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Apply Georgia globally without using an @apply on a custom utility
+   (some Tailwind setups may not generate `font-georgia` utilities).
+   We also ensure the default `font-serif` maps to Georgia via Tailwind config.
+*/
+
+@layer base {
+  html, body {
+    font-family: Georgia, serif;
+    letter-spacing: 0.3px;
+  }
+}
+
+@layer components {
+  /* keep .font-serif mapping for any explicit use (optional) */
+  .font-serif {
+    font-family: Georgia, serif;
+  }
+}
